@@ -1,84 +1,38 @@
 # Jake & Elwood Agency
 
-A responsive multi-page website for a creative agency, built with mobile-first design principles.
+A responsive, three-page site for a fictional creative agency, built with vanilla HTML, CSS, and JavaScript for the **Taking It to the Next Level** unit of Scrimba’s [Learn Responsive Web Design](https://scrimba.com/learn-responsive-web-design-c029) course.
 
-## Project Description
-
-This project showcases a modern, responsive website with clean typography and a bold color scheme. The site features multiple pages including a homepage, about page, and contact page, all optimized for mobile, tablet, and desktop viewports.
-
-## Features
-
-- **Mobile-first responsive design**
-- **Custom CSS variables** for consistent theming
-- **Semantic HTML5** structure
-- **Modular CSS** organization
-- **Accessible** design patterns
+This version follows the tutorial’s design and implementation patterns, including the mobile-first layout and shared CSS Grid. My changes are targeted fixes to the production build, keyboard navigation, and contact demo.
 
 ## Screenshots
 
-|Wide|Mobile|
-|-|-|
-|![Wide](./docs/shots/wide.png)|![Mobile](./docs/shots/mobile.png)|
+| Desktop | Mobile |
+| --- | --- |
+| ![Home page on desktop](docs/shots/wide.png) | ![Home page on mobile](docs/shots/mobile.png) |
 
-## Project Structure
+See the [home page layout diagram](docs/homepage-layout.md) for how the sections adapt to narrower screens.
 
-```
-res-jake-elwood/
-├── index.html          # Homepage
-├── about.html          # About page
-├── contact.html        # Contact page
-├── src/
-│   ├── css/
-│   │   ├── variables.css    # CSS custom properties
-│   │   └── style.css        # Main stylesheet
-│   ├── js/
-│   │   └── main.js          # JavaScript functionality
-│   └── images/              # Image assets
-├── docs/
-│   ├── text files/          # Content documentation
-│   └── wireframes/          # Design references
-└── README.md
+## Run locally
+
+Use Node.js 20.19+ on the 20.x line, or Node.js 22.12 or later.
+
+```sh
+npm ci
+npm run dev
 ```
 
-## Technologies Used
+Run `npm run build` to generate the three static pages in `dist/`. Run `npm run preview` to check that build locally.
 
-- HTML5
-- CSS3 (Custom Properties, Flexbox, Grid)
-- JavaScript (ES6+)
-- Google Fonts (Montserrat)
-- Font Awesome 7.0.1 (Icon Library via CDN)
+## Project structure
 
-## Color Palette
+- `index.html`, `about.html`, and `contact.html` are the three page entry points.
+- `src/css/` contains the mobile-first styles and shared custom properties.
+- `src/js/main.js` handles mobile navigation, the footer year, and the contact demo. The form validates the fields and opens a confirmation dialog without transmitting or storing the input.
+- `vite.config.js` configures the multipage build and relative asset paths.
+- `docs/` contains screenshots and the layout diagram. See [agents.md](agents.md) for project conventions.
 
-- **Primary:** White (#FFFFFF)
-- **Secondary:** Black (#000000)
-- **Accent:** Yellow (#FFE600)
-- **Dark Gray:** #404040
-- **Light Gray:** #EBEBEB
+## References
 
-## Typography
-
-- **Font Family:** Montserrat, sans-serif
-- **Font Weights:** 300 (Light), 400 (Normal), 700 (Bold)
-- **Base Size:** 16px
-
-## Development Guidelines
-
-This project follows specific development conventions documented in `agents.md`, including:
-
-- Mobile-first CSS approach (baseline: 375px)
-- Semantic class naming conventions
-- Comprehensive inline comments for learning
-- Section-based code organization
-
-## External Resources
-
-- **Google Fonts:** [Montserrat](https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap)
-- **Font Awesome:** [v7.0.1 via CDN](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css)
-  - Icon Library: https://fontawesome.com/
-  - CDN Provider: https://cdnjs.com/libraries/font-awesome
-
-## Links and References
-
-- Figma design: [Jake & Elwood](https://xd.adobe.com/spec/f255d364-6d5e-4aaf-7703-6f8d0a398281-8464/grid/)
-- Based on a tutorial in Scrimba's [_Learn Responsive Web Design_](https://scrimba.com/learn-responsive-web-design-c029) 
+- Scrimba unit **Taking It to the Next Level** in [Learn Responsive Web Design](https://scrimba.com/learn-responsive-web-design-c029)
+- Adobe XD design reference for [Jake & Elwood](https://xd.adobe.com/spec/f255d364-6d5e-4aaf-7703-6f8d0a398281-8464/grid/)
+- [Montserrat via Google Fonts](https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap) and [Font Awesome 7.0.1 via cdnjs](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css)
