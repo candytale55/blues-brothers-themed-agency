@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="./src/images/logo.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jake & Elwood Agency</title>
+  <title>Contact | Jake &amp; Elwood Agency</title>
 
   <!-- link to google fonts -->
   <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet" />
@@ -31,11 +31,11 @@
             alt="Jake & Elwood Agency Logo" />
         </a>
 
-        <button class="open-nav-btn" aria-label="Open navigation">&#9776;
+        <button class="open-nav-btn" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">&#9776;
         </button>
 
 
-      <nav class="header-nav">
+      <nav id="primary-navigation" class="header-nav" aria-label="Primary">
         
         <button class="close-nav-btn" aria-label="Close navigation">
           &times;
@@ -59,7 +59,7 @@
 
           <li class="nav-element">
             <a 
-              href="./contact.html" class="nav-link link current">
+              href="./contact.html" class="nav-link link current" aria-current="page">
                 Contact</a>
           </li>
         </ul>
@@ -126,26 +126,18 @@
         &copy; Jake & Elwood <span class="copy-year">2019</span>
       </p>
     </div>
-    <ul class="rss-links-list">
+    <ul class="rss-links-list" aria-hidden="true">
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-facebook-f"></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-facebook-f"></i></span>
       </li>
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-tiktok"></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-tiktok"></i></span>
       </li>
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-youtube"></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-youtube"></i></span>
       </li>
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-square-instagram"></i></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-square-instagram"></i></span>
       </li>
     </ul>
   </footer>
