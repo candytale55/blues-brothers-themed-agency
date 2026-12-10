@@ -12,7 +12,7 @@
 ### File Organization
 
 - **Separate concerns:** CSS variables in dedicated `variables.css` file
-- **Modular structure:** Each major section documented in its own `.md` file in `/docs`
+- **Project documentation:** Keep the layout overview and current screenshots in `docs/`.
 - **Mobile-first approach:** Always start with mobile viewport (375px baseline)
   - Current breakpoints: 400px for the hero and 600px for layout and navigation.
 - **Clear naming:** Use semantic, descriptive class names
