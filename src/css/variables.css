@@ -55,9 +55,5 @@
   /* --color-error: ; */
   /* --color-info: ; */
 
-  /* Breakpoints - Mobile-first approach (375px baseline) */
-  --breakpoint-mobile-base: 375px; 
-  --breakpoint-tablet: 768px;
-  /* --breakpoint-desktop: 1024px; */
-  /* --breakpoint-wide: 1440px; */
+  /* Breakpoints are declared in style.css: 400px for the hero, 600px for layout. */
 }

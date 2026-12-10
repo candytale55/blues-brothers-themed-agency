@@ -98,7 +98,7 @@ nav {
   margin-top: 1em;
 }
 
-.hero-btn:hover, .btn-primary:hover,
+.hero-btn:hover, .btn-primary:enabled:hover,
 .hero-btn:focus, .btn-primary:focus {
   background-color: var(--btn-hover-bg);
   text-decoration: none;
@@ -306,7 +306,7 @@ header {
 
 .hero {
   background-image: url(../images/hero-bg.jpg);
-  /*TODO: Accessibility tags*/
+  background-image: image-set(url(../images/hero-bg.webp) type("image/webp"), url(../images/hero-bg.jpg) type("image/jpeg"));
   background-size: cover;
   background-color: var(--bg-secondary);
   background-position: bottom;
@@ -380,9 +380,7 @@ header {
 }
 
 .rss-link {
-  font-size: 1.5rem
-    /* 24px */
-  ;
+  font-size: 1.5rem;
   color: var(--text-title-color);
   margin: 0 .5em;
 }
@@ -535,14 +533,15 @@ textarea {
   margin-left: auto;
 }
 
+.btn-primary:disabled {
+  cursor: default;
+  background-color: var(--light-gray);
+  color: var(--dark-gray);
+}
+
 @media (min-width: 600px) {
 
-  .main-image {
-    grid-column: 2; /* TODO: Isn't this redundant with the previous definition? */
-  }
-
-  .main-text {
-    grid-column: 3 / span 2;
+  .contact-template .main-text {
     grid-row: span 2;
   }
 
@@ -552,7 +551,7 @@ textarea {
   }  
 
   .contact-form {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-column-gap: 1em;
     grid-auto-flow: dense;
   }
@@ -574,4 +573,14 @@ textarea {
   .btn-primary {
     grid-column: 2;
   }
+}
+.contact-confirmation {
+  margin: auto;
+  max-width: min(26rem, calc(100% - 2rem));
+  padding: 1.5rem;
+  border: 0;
+}
+
+.contact-confirmation::backdrop {
+  background: rgb(0 0 0 / 65%);
 }

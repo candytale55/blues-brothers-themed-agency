@@ -48,3 +48,17 @@ if (navigation && openButton && closeButton) {
 
   navigation.closest('.header-content').classList.add('navigation-enhanced');
 }
+
+const contactForm = document.querySelector('.contact-form');
+const confirmation = document.querySelector('.contact-confirmation');
+const sendButton = contactForm?.querySelector('[type="submit"]');
+
+if (contactForm && sendButton && typeof confirmation?.showModal === 'function') {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    contactForm.reset();
+    confirmation.showModal();
+  });
+  confirmation.addEventListener('close', () => sendButton.focus());
+  sendButton.disabled = false;
+}

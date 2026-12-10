@@ -70,49 +70,56 @@
 
   <!--====CONTACT PAGE====-->
 
-  <main class="main-grid main-template">
+  <main class="main-grid main-template contact-template">
 
     <h1 class="page-title">Contact.</h1> 
 
-    <p class="subtitle">Let us know how we can help you need and we'll drive over to your place in our Bluesmobile the following day to discuss the deal.</p>
+    <p class="subtitle">Let us know how we can help you and we'll drive over to your place in our Bluesmobile the following day to discuss the deal.</p>
 
-    <img class="main-image contact-image" src="./src/images/contact.jpg" alt="Row of colorful mailboxes in front of dense green foliage." class="main-image">
+    <img class="main-image contact-image" src="./src/images/contact.jpg" alt="Row of colorful mailboxes in front of dense green foliage." width="367" height="185">
     
-    <div class="secondary-text">
+    <div class="secondary-text" id="contact-note">
       
       <h2 class="section-title">Getting in touch with us </h2>
 
-      <p>You can either use the form or send us an email. I'll get back in touch with you as soon as possible!</p>
+      <p>This demo simulates sending a message. Your information stays on this page.</p>
     </div>
 
     <div class="main-text">
-      <form action="POST" class="contact-form">
+      <form class="contact-form" aria-describedby="contact-note">
         
         <label 
           for="name" class="name-label">Name</label>
         <input 
           type="text" 
-          id="name"  class="name-input">
+          id="name" name="name" autocomplete="name" required class="name-input">
 
         <label 
           for="email" class="email-label">Email</label>
         <input 
           type="email"  class="email-input" 
-          id="email">
+          id="email" name="email" autocomplete="email" required>
 
         <label 
           for="message"
            class="message-label">Message</label>
         <textarea 
-          id="message"
+          id="message" name="message" required
            class="message-textarea"></textarea>
         
-        <button class="btn btn-primary">send</button>
+        <button type="submit" class="btn btn-primary" disabled>Send</button>
 
 
       </form>
     </div>
     
+    <dialog class="contact-confirmation" aria-labelledby="confirmation-title" aria-describedby="confirmation-description">
+      <h2 id="confirmation-title">Message sent (demo)</h2>
+      <p id="confirmation-description">Your submission was simulated. No message was sent.</p>
+      <form method="dialog">
+        <button class="btn btn-primary" autofocus>Close</button>
+      </form>
+    </dialog>
   </main>
 
   <footer class="footer main-grid">
