@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>J&amp;E</title>
+  <rect width="32" height="32" rx="5" fill="#ffe600"/>
+  <g fill="none" stroke="#000" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 10v9a3 3 0 0 1-6 0"/>
+    <path d="m21 22-7-8a2.5 2.5 0 1 1 4-2c0 3-5.5 3.5-5.5 7a3 3 0 0 0 3 3c2.6 0 4.1-2 5-4.1"/>
+    <path d="M29 10h-5v12h5m-5-6h4"/>
+  </g>
+</svg>

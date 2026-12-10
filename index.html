@@ -3,19 +3,20 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <link rel="icon" type="image/svg+xml" href="./src/images/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jake & Elwood Agency</title>
+  <title>Home | Jake &amp; Elwood Agency</title>
 
   <!-- link to google fonts -->
   <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet" />
 
   <!-- https://cdnjs.com/libraries/font-awesome -->
 
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet"
+    integrity="sha384-rWj9FmWWt3OMqd9vBkWRhFavvVUYalYqGPoMdL1brs/qvvqz88gvLShYa4hKNyqb" crossorigin="anonymous" />
   <!-- CSS -->
-  <link rel="stylesheet" href="/src/css/variables.css" />
-  <link rel="stylesheet" href="/src/css/style.css" />
+  <link rel="stylesheet" href="./src/css/variables.css" />
+  <link rel="stylesheet" href="./src/css/style.css" />
 </head>
 
 <body>
@@ -30,11 +31,11 @@
             alt="Jake & Elwood Agency Logo" />
         </a>
 
-        <button class="open-nav-btn" aria-label="Open navigation">&#9776;
+        <button class="open-nav-btn" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">&#9776;
         </button>
 
 
-      <nav class="header-nav">
+      <nav id="primary-navigation" class="header-nav" aria-label="Primary">
         
         <button class="close-nav-btn" aria-label="Close navigation">
           &times;
@@ -45,7 +46,7 @@
         <ul class="nav-list">
           
           <li class="nav-element">
-            <a href="./index.html" class="nav-link link current">Home</a>
+            <a href="./index.html" class="nav-link link current" aria-current="page">Home</a>
           </li>
         
           <li class="nav-element">
@@ -117,32 +118,24 @@
         &copy; Jake & Elwood <span class="copy-year">2019</span>
       </p>
     </div>
-    <ul class="rss-links-list">
+    <ul class="rss-links-list" aria-hidden="true">
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-facebook-f"></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-facebook-f"></i></span>
       </li>
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-tiktok"></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-tiktok"></i></span>
       </li>
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-youtube"></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-youtube"></i></span>
       </li>
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-square-instagram"></i></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-square-instagram"></i></span>
       </li>
     </ul>
   </footer>
 
   <!-- JavaScript -->
-  <script type="module" src="/src/js/main.js"></script>
+  <script type="module" src="./src/js/main.js"></script>
 </body>
 
 </html>

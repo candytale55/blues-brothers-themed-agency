@@ -3,19 +3,20 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <link rel="icon" type="image/svg+xml" href="./src/images/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jake & Elwood Agency</title>
+  <title>Contact | Jake &amp; Elwood Agency</title>
 
   <!-- link to google fonts -->
   <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet" />
 
   <!-- https://cdnjs.com/libraries/font-awesome -->
 
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet"
+    integrity="sha384-rWj9FmWWt3OMqd9vBkWRhFavvVUYalYqGPoMdL1brs/qvvqz88gvLShYa4hKNyqb" crossorigin="anonymous" />
   <!-- CSS -->
-  <link rel="stylesheet" href="/src/css/variables.css" />
-  <link rel="stylesheet" href="/src/css/style.css" />
+  <link rel="stylesheet" href="./src/css/variables.css" />
+  <link rel="stylesheet" href="./src/css/style.css" />
 </head>
 
 <body>
@@ -30,11 +31,11 @@
             alt="Jake & Elwood Agency Logo" />
         </a>
 
-        <button class="open-nav-btn" aria-label="Open navigation">&#9776;
+        <button class="open-nav-btn" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">&#9776;
         </button>
 
 
-      <nav class="header-nav">
+      <nav id="primary-navigation" class="header-nav" aria-label="Primary">
         
         <button class="close-nav-btn" aria-label="Close navigation">
           &times;
@@ -58,7 +59,7 @@
 
           <li class="nav-element">
             <a 
-              href="./contact.html" class="nav-link link current">
+              href="./contact.html" class="nav-link link current" aria-current="page">
                 Contact</a>
           </li>
         </ul>
@@ -69,49 +70,56 @@
 
   <!--====CONTACT PAGE====-->
 
-  <main class="main-grid main-template">
+  <main class="main-grid main-template contact-template">
 
     <h1 class="page-title">Contact.</h1> 
 
-    <p class="subtitle">Let us know how we can help you need and we'll drive over to your place in our Bluesmobile the following day to discuss the deal.</p>
+    <p class="subtitle">Let us know how we can help you and we'll drive over to your place in our Bluesmobile the following day to discuss the deal.</p>
 
-    <img class="main-image contact-image" src="./src/images/contact.jpg" alt="Row of colorful mailboxes in front of dense green foliage." class="main-image">
+    <img class="main-image contact-image" src="./src/images/contact.jpg" alt="Row of colorful mailboxes in front of dense green foliage." width="367" height="185">
     
-    <div class="secondary-text">
+    <div class="secondary-text" id="contact-note">
       
       <h2 class="section-title">Getting in touch with us </h2>
 
-      <p>You can either use the form or send us an email. I'll get back in touch with you as soon as possible!</p>
+      <p>This demo simulates sending a message. Your information stays on this page.</p>
     </div>
 
     <div class="main-text">
-      <form action="POST" class="contact-form">
+      <form class="contact-form" aria-describedby="contact-note">
         
         <label 
           for="name" class="name-label">Name</label>
         <input 
           type="text" 
-          id="name"  class="name-input">
+          id="name" name="name" autocomplete="name" required class="name-input">
 
         <label 
           for="email" class="email-label">Email</label>
         <input 
           type="email"  class="email-input" 
-          id="email">
+          id="email" name="email" autocomplete="email" required>
 
         <label 
           for="message"
            class="message-label">Message</label>
         <textarea 
-          id="message"
+          id="message" name="message" required
            class="message-textarea"></textarea>
         
-        <button class="btn btn-primary">send</button>
+        <button type="submit" class="btn btn-primary" disabled>Send</button>
 
 
       </form>
     </div>
     
+    <dialog class="contact-confirmation" aria-labelledby="confirmation-title" aria-describedby="confirmation-description">
+      <h2 id="confirmation-title">Message sent (demo)</h2>
+      <p id="confirmation-description">Your submission was simulated. No message was sent.</p>
+      <form method="dialog">
+        <button class="btn btn-primary" autofocus>Close</button>
+      </form>
+    </dialog>
   </main>
 
   <footer class="footer main-grid">
@@ -125,32 +133,24 @@
         &copy; Jake & Elwood <span class="copy-year">2019</span>
       </p>
     </div>
-    <ul class="rss-links-list">
+    <ul class="rss-links-list" aria-hidden="true">
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-facebook-f"></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-facebook-f"></i></span>
       </li>
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-tiktok"></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-tiktok"></i></span>
       </li>
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-youtube"></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-youtube"></i></span>
       </li>
       <li class="rss-item">
-        <a href="#" class="link rss-link">
-          <i class="fa-brands fa-square-instagram"></i></i>
-        </a>
+        <span class="rss-link"><i class="fa-brands fa-square-instagram"></i></span>
       </li>
     </ul>
   </footer>
 
   <!-- JavaScript -->
-  <script type="module" src="/src/js/main.js"></script>
+  <script type="module" src="./src/js/main.js"></script>
 </body>
 
 </html>

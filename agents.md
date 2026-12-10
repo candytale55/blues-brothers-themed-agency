@@ -1,5 +1,12 @@
 # Project Development Rules & Workflow
 
+## Scope for the first Scrimba release
+- Preserve the Scrimba design, the three public pages, and the HTML, CSS and JavaScript vanilla stack for the first release.
+- Keep fixes scoped to the issue. Ask before deleting files or creating commits. Work on a dedicated branch and leave publication to the maintainer.
+- Use Vite for development and production builds. Verify that the build contains all three pages and that links and resources work under a deployment subpath.
+- Check keyboard navigation below and above 600px whenever the shared header changes. Check all three pages when changing shared markup or styles.
+- Keep the contact form a clearly labeled, local-only demo. Confirm submission in a dialog without sending or storing the user’s data.
+
 ## 📋 General Guidelines
 
 ### File Organization
@@ -7,8 +14,7 @@
 - **Separate concerns:** CSS variables in dedicated `variables.css` file
 - **Modular structure:** Each major section documented in its own `.md` file in `/docs`
 - **Mobile-first approach:** Always start with mobile viewport (375px baseline)
-  - 375px: Industry standard, covers ~70% of mobile devices
-  - Breakpoints: Tablet (768px), Desktop (1024px), Wide (1440px)
+  - Current breakpoints: 400px for the hero and 600px for layout and navigation.
 - **Clear naming:** Use semantic, descriptive class names
 
 ### Documentation Standards
@@ -46,7 +52,7 @@
 
 ### Styling Conventions
 
-- Use CSS custom properties (variables) for colors, fonts, spacing, breakpoints
+- Use CSS custom properties (variables) for colors, fonts and spacing
   - Define all variables in `:root` in `variables.css`
   - Keep `:root` rule open for incremental variable additions
 - Apply `border-radius` via CSS variables for consistency
@@ -76,7 +82,7 @@
 - Start with mobile layout
 - Use viewport units where appropriate (`svh` for small viewport height)
 - Use flexbox for layouts (`flex-direction: column` on mobile)
-- Plan for tablet and desktop breakpoints (defined in variables)
+- Keep media queries in the stylesheet.
 
 ### Images
 
